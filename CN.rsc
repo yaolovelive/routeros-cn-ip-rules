@@ -1,4 +1,4 @@
-# Generated at: 2026-12-30 01:08:07 UTC
+# Generated at: 2026-12-31 00:50:52 UTC
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list
 # Count: IPv4=4111, IPv6=1293
 /ip firewall address-list
